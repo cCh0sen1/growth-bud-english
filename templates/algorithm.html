@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}算法状态{% endblock %}
+{% block content %}
+<div class="page-heading"><div><p class="eyebrow">可解释强化学习</p><h1>Q-learning 算法状态</h1><p>状态由掌握程度和当前难度组成；每位学习者、每个类别的 Q 表独立保存。</p></div></div>
+<section class="formula-card"><div><span>更新公式</span><strong>Q(s,a) ← Q(s,a) + α [ r + γ max Q(s′,a′) − Q(s,a) ]</strong></div><div><span>当前参数</span><strong>α = 0.20　γ = 0.90　ε = 0.15</strong></div><div><span>冷启动先验</span><strong>低→降低　中→保持　高→提高（仅打破全零平局）</strong></div></section>
+<section class="card"><h2>最近策略更新</h2><div class="table-scroll"><table><thead><tr><th>时间</th><th>类别</th><th>状态 s</th><th>动作 a</th><th>奖励 r</th><th>下一状态 s′</th><th>Q 变化</th></tr></thead><tbody>{% for r in changes %}<tr><td>{{ r['answered_at'] }}</td><td>{{ categories[r['category']] }}</td><td>{{ r['state_before'] }}</td><td><span class="action-chip">{{ r['action'] }}</span></td><td>{{ '%+.2f'|format(r['reward']) }}</td><td>{{ r['state_after'] }}</td><td>{{ '%.3f'|format(r['q_old']) }} → {{ '%.3f'|format(r['q_new']) }}</td></tr>{% else %}<tr><td colspan="7" class="empty-cell">完成答题后，这里会展示真实更新过程。</td></tr>{% endfor %}</tbody></table></div></section>
+<section class="card"><h2>已学习的 Q 值</h2><div class="table-scroll"><table><thead><tr><th>类别</th><th>掌握程度</th><th>难度</th><th>动作</th><th>Q 值</th><th>更新时间</th></tr></thead><tbody>{% for q in q_values %}<tr><td>{{ categories[q['category']] }}</td><td>{{ q['mastery'] }}</td><td>{{ q['difficulty'] }}</td><td>{{ q['action'] }}</td><td>{{ '%.5f'|format(q['q_value']) }}</td><td>{{ q['updated_at'] }}</td></tr>{% else %}<tr><td colspan="6" class="empty-cell">尚无非零 Q 值。</td></tr>{% endfor %}</tbody></table></div></section>
+{% endblock %}
+

@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+{% set last = stats.recent[0] if user and stats.recent else none %}
+<section class="welcome">
+  <div><b class="kicker">成长芽　/　个性化早教交互系统</b>
+  <h1>{{ '你好，' ~ user.nickname ~ '！' if user else '你好，我是小芽！' }}</h1>
+  <p>{{ '上次练了' ~ categories[last.category] ~ '，今天继续吧！' if last else '选一个喜欢的主题，和小芽一起完成 5 道题。' }}</p>
+  <div class="actions">
+  {% if user %}<a class="button primary" href="{{ url_for('learning.question', category=last.category) if last else '/learn/' }}">{{ '继续上次练习' if last else '开始学习' }}　→</a>
+  <a class="button ghost" href="/learn/review">错题复习 · {{ due }}</a>
+  {% else %}<a class="button primary" href="/profiles">{{ '选择学习者' if users else '创建学习者' }}　→</a><a class="button ghost" href="/about">了解系统</a>{% endif %}
+  </div></div>
+  <div class="scene"><span>✦</span><img src="/static/buddy.svg" alt="虚拟早教助手小芽"><span>✦</span></div>
+</section>
+{% if user %}<div class="overview"><span>累计答题　<b>{{ stats.total }}</b></span><span>答对　<b>{{ stats.correct }}</b></span><span>正确率　<b>{{ (stats.accuracy|string ~ '%') if stats.total else '—' }}</b></span><a href="/statistics/">成长统计 →</a></div>{% endif %}
+<div class="section-title"><h2>今天想学什么？</h2><a href="/learn/">学习中心 →</a></div>
+{% include 'topics.html' %}
+{% if last %}<div class="section-title"><h2>最近练习</h2><a href="/records/">全部记录 →</a></div>
+{% for r in stats.recent[:3] %}<a class="recent-row" href="/records/{{ r.id }}"><b>{{ categories[r.category] }}</b><span>{{ r.question_prompt }}</span><small>{{ '答对啦' if r.is_correct else '查看详情' }} →</small></a>{% endfor %}{% endif %}
+{% endblock %}
+

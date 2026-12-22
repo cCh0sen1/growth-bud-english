@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}学习记录详情{% endblock %}
+{% block content %}
+<div class="page-heading"><div><p class="eyebrow">记录 #{{ record['id'] }}</p><h1>单次学习详情</h1></div><a class="button ghost" href="{{ url_for('records.index') }}">返回记录</a></div>
+<section class="detail-grid">
+  <div class="card wide-card"><h2>{{ record['question_prompt'] }}</h2><dl><dt>用户答案</dt><dd>{{ record['user_answer'] }}</dd><dt>正确答案</dt><dd>{{ record['correct_answer'] }}</dd><dt>判分结果</dt><dd>{{ '正确' if record['is_correct'] else '错误' }}</dd><dt>类别 / 难度</dt><dd>{{ categories[record['category']] }} / {{ record['difficulty'] }} 级</dd><dt>答题耗时</dt><dd>{{ record['duration_seconds'] }} 秒</dd><dt>答题时间</dt><dd>{{ record['answered_at'] }}</dd></dl></div>
+  <div class="card"><h2>Q-learning 更新</h2><dl><dt>当前状态 s</dt><dd>{{ record['state_before'] }}</dd><dt>动作 a</dt><dd>{{ record['action'] }}</dd><dt>即时奖励 r</dt><dd>{{ record['reward'] }}</dd><dt>下一状态 s′</dt><dd>{{ record['state_after'] }}</dd><dt>Q 值</dt><dd>{{ '%.4f'|format(record['q_old']) }} → {{ '%.4f'|format(record['q_new']) }}</dd></dl></div>
+</section>
+{% endblock %}

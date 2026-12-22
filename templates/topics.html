@@ -1,0 +1,12 @@
+{% set topics = [('numbers','数字认知','数一数，试试加减法'),('shapes','颜色与形状','找颜色，拼图形'),('language','基础语言','读词语，理解小故事'),('english','英语乐园','看图听音，学单词')] %}
+<div class="topics">
+{% for key,label,desc in topics %}
+<a class="topic {{ key }}" href="{{ (url_for('learning.studio') if key=='english' else url_for('learning.question',category=key)) if active_user_id else url_for('main.profiles') }}">
+  <div class="art" aria-hidden="true">{% if key=='numbers' %}<i>1</i><i>2</i><i>3</i>{% elif key=='shapes' %}<i></i><i></i><i></i>{% elif key=='language' %}<i>文</i><i>字</i>{% else %}<i>A</i><i>B</i><i>C</i>{% endif %}</div>
+  <div class="topic-copy"><strong>{{ label }}</strong><span>{{ desc }}</span>
+  {% if question_counts is defined %}<small>{% for level,count in question_counts[key].items() %}{{ level }}级 {{ count }}题{{ ' · ' if not loop.last }}{% endfor %}</small>{% endif %}
+  {% set done=session.get('rounds',{}).get(key,[])|length if active_user_id else 0 %}
+  <b>{{ ('继续练习 ' ~ done ~ '/5') if done else '开始练习' }}　→</b></div>
+</a>
+{% endfor %}
+</div>

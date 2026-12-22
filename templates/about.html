@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block title %}系统说明{% endblock %}
+{% block content %}
+<div class="page-heading"><div><p class="eyebrow">系统说明</p><h1>完整、可解释的本地学习闭环</h1></div></div>
+<section class="content-card"><h2>系统定位</h2><p>本系统是面向学前基础认知练习的软件端虚拟助手，不是实体机器人，也不进行儿童能力诊断。学习结果只用于本地难度调节。</p><h2>一次答题如何运行</h2><ol><li>读取该学习者在当前类别的最近五次表现。</li><li>把掌握程度与当前难度组合为状态。</li><li>使用 ε-greedy 从降低、保持、提高中选择动作，并在 1—3 级内确定本题难度。</li><li>提交答案后判分、计算奖励、生成下一状态并更新 Q 值。</li><li>保存题目快照、答案、耗时、状态、动作、奖励和 Q 值变化。</li></ol><h2>隐私边界</h2><p>系统只需要昵称或匿名编号，不采集真实姓名、身份证号、住址、面部图像或声音。</p></section>
+{% endblock %}
+

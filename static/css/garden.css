@@ -1,0 +1,70 @@
+:root{--ink:#193d40;--mint-dark:#08745e;--cream:#f5f8f6;--line:#dce8e2;--shadow:0 9px 28px #255f4910}
+body{font-family:"Microsoft YaHei",system-ui,sans-serif}
+.topbar{background:#fff;gap:24px;height:auto;min-height:74px;padding:10px 4vw}
+.topbar nav{display:flex;gap:4px;overflow:auto;white-space:nowrap}
+.topbar nav a{padding:8px 12px;border-radius:12px}
+.topbar a[aria-current]{color:#086951;background:#def5eb;font-weight:bold}
+.page-shell{max-width:1180px;padding-top:30px}
+.page-shell h1,.page-shell h2{font-family:inherit;letter-spacing:-.03em}
+.button.primary,.say{background:#08745e;color:white;box-shadow:0 3px #055844}
+.button.ghost{background:#fff}
+.actions,.page-heading,.quiz-top{flex-wrap:wrap}
+.welcome,.studio-title,.overview,.section-title,.recent-row,.turn,.counter{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.welcome{background:radial-gradient(circle at 80% 155%,#a8e2be 0 29%,transparent 29.2%),linear-gradient(115deg,#dcf6ec,#bcf1e6);padding:30px 6%;border-radius:32px;overflow:hidden}
+.welcome h1,.studio-title h1{font-size:clamp(28px,4vw,44px);margin:4px 0;line-height:1.4;overflow-wrap:anywhere}
+.welcome p{margin:8px 0 20px}
+.kicker{font-size:12px;letter-spacing:.14em;color:#08745e}
+.scene{display:flex;align-items:center;color:#fff;font-size:38px}
+.scene img{width:clamp(155px,20vw,245px)}
+.scene span:last-child{align-self:flex-start;color:#ffc43f}
+.overview,.recent-row{padding:16px 24px;background:white;border:1px solid var(--line);border-radius:18px;flex-wrap:wrap;margin:14px 0}
+.overview b{font-size:21px}
+.section-title a,.overview a,.recent-row small,.studio-link{color:#08745e;font-weight:700}
+.topics{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.topic{border-radius:24px;overflow:hidden;background:white;box-shadow:var(--shadow);border:1px solid var(--line);transition:transform .2s}
+.topic:hover{transform:translateY(-4px)}
+.topic-copy{display:grid;gap:5px;padding:18px 22px}
+.topic-copy strong{font-size:22px}
+.topic-copy span,.topic-copy small{color:#59716f;font-size:14px}
+.topic-copy b{margin-top:10px;color:#08745e}
+.art{display:flex;height:130px;align-items:center;justify-content:center;background:#d8f3ec}
+.art i{display:grid;place-items:center;width:52px;height:60px;border-radius:14px;font:bold 37px system-ui;color:white;background:#168b82;transform:rotate(-12deg);box-shadow:inset 0 -5px #0001,0 6px 6px #174f4310}
+.art i:nth-child(2){background:#ff946f;transform:translateY(-10px) rotate(5deg)}
+.art i:nth-child(3){background:#f5b233;transform:rotate(16deg)}
+.shapes .art{background:#ffead9}.shapes i:first-child{border-radius:50%;height:52px}.shapes i:nth-child(2){clip-path:polygon(50% 0,100% 100%,0 100%)}
+.language .art{background:#e0edff}.language i:first-child{background:#538cda}
+.english .art{background:#eee5ff}.english i:first-child{background:#8766cc}
+.studio-title{margin-bottom:20px;flex-wrap:wrap}
+.studio-grid{display:grid;grid-template-columns:260px 1fr;gap:20px}
+.studio-grid aside,.desk{background:white;border:1px solid var(--line);border-radius:26px;padding:20px;box-shadow:var(--shadow);min-width:0}
+.studio-grid h3{margin:0 0 12px;padding:0 10px;display:flex;justify-content:space-between;align-items:center}
+#studio small{color:#59716f;font-size:13px}
+#studio button{border:0;border-radius:14px;padding:10px 16px;cursor:pointer;font-weight:bold}
+#studio button:hover{filter:brightness(.95)}
+#themes button,.turn button,.slower,#listen,#modes button{background:transparent;color:#466261}
+#themes button{display:flex;width:100%;justify-content:space-between;gap:14px;padding:9px 12px;white-space:nowrap}
+#themes button[aria-pressed=true],.turn button[aria-pressed=true],#studio .slower{background:#def5eb;color:#06654f}
+#modes{display:flex;padding:5px;background:#edf3f1;border-radius:18px}
+#modes button{flex:1}
+#modes button[aria-pressed=true]{background:white;color:#096e59;box-shadow:0 3px 10px #244c4315}
+.desk{text-align:center}
+#exercise{padding:18px 5% 0}
+.counter{color:#57736b;font-size:14px}
+progress{accent-color:#0b9271;width:38%;height:12px}
+.picture{font-size:106px;margin:14px auto 0;background:#fff2d7;width:176px;line-height:166px;border-radius:48% 52% 45% 55%}
+.picture.compact{font-size:76px;line-height:112px;width:125px;margin-bottom:12px}
+#exercise h2{margin:24px 0;font-size:26px}
+#exercise h2[lang]{font:bold clamp(32px,5vw,46px) system-ui;margin:6px 0 0;overflow-wrap:anywhere}
+.meaning{font-size:20px;color:#55706b;margin-bottom:16px}
+#studio .say{padding:12px 30px;margin-right:12px}
+.turn{border-top:1px solid var(--line);margin-top:24px;padding-top:12px}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:24px 0}
+#studio .picks button{font-size:clamp(16px,2vw,22px);overflow-wrap:anywhere;padding:12px 4px;min-height:98px;background:#fffaef;border:2px solid #f1e6cf;color:var(--ink)}
+#studio .desk:has(#say) .picks button{font-size:56px}
+#studio .picks .right{background:#d6f8e6;border-color:#0b9670}
+#studio .picks .wrong{background:#ffe8de;border-color:#e77449}
+.studio-link{float:right}
+.option{font-size:20px;border-width:2px;overflow-wrap:anywhere}
+.option:focus-within,button:focus-visible,a:focus-visible{outline:3px solid #5e83c7;outline-offset:3px}
+@media(max-width:1100px){.topbar{flex-wrap:wrap;justify-content:space-between;gap:6px}.topbar nav{order:3;flex-basis:100%}.topics{grid-template-columns:1fr 1fr}.studio-grid{grid-template-columns:205px minmax(0,1fr)}.studio-grid aside,.desk{padding:12px}}
+@media(max-width:760px){.studio-grid{display:block}.studio-grid aside{margin-bottom:12px}#themes{display:flex;overflow:auto}#themes button{width:auto}.scene span{display:none}.scene img{width:110px}.welcome{padding:24px}.turn{gap:2px}#studio button{padding:10px 8px;font-size:14px}#exercise{padding:16px 0 0}.overview{padding:12px;font-size:13px}.overview b{font-size:16px}.page-shell{padding:18px 12px}.feedback-card{padding:22px}.explain-band{flex-wrap:wrap}.page-heading{gap:10px}.art i{width:36px;height:43px;font-size:25px}.art{height:90px}.topic-copy{padding:12px}.topics{gap:10px}.topic-copy strong{font-size:18px}.topic-copy small{font-size:12px}.topic-copy span{font-size:13px}.topic-copy b{font-size:14px}.welcome{position:relative}.scene{position:absolute;right:12px;top:8px}.scene img{width:68px}.welcome h1,.kicker{display:block;max-width:calc(100% - 52px)}.picks{gap:5px}#studio .desk:has(#say) .picks button{font-size:40px}.studio-title .actions{gap:8px}.studio-title .button{padding:10px 14px}}

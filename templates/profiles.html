@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block title %}学习者档案{% endblock %}
+{% block content %}
+<div class="page-heading"><div><p class="eyebrow">学习者管理</p><h1>选择今天的学习者</h1><p>使用昵称和匿名编号，不需要填写真实姓名。</p></div></div>
+<section class="two-column">
+  <div class="card"><h2>现有档案</h2>
+    <div class="profile-list">
+    {% for user in users %}<article class="profile-row {{ 'active' if active_user_id == user['id'] }}">
+      <div class="avatar">{{ user['nickname'][0] }}</div><div class="grow"><strong>{{ user['nickname'] }}</strong><small>{{ user['anonymous_code'] }}</small></div>
+      <form method="post" action="{{ url_for('main.profile_select', user_id=user['id']) }}"><button class="button small">选择</button></form>
+      <details><summary>管理</summary><div class="popover">
+        <form method="post" action="{{ url_for('main.profile_update', user_id=user['id']) }}"><input name="nickname" value="{{ user['nickname'] }}" maxlength="30" required><button class="text-button">保存昵称</button></form>
+        <form method="post" action="{{ url_for('main.profile_delete', user_id=user['id']) }}" onsubmit="return confirm('删除后该学习者的记录与 Q 值也会删除，确定吗？')"><button class="text-button danger">删除档案</button></form>
+      </div></details>
+    </article>{% else %}<div class="empty"><span>🌱</span><p>还没有学习者档案。</p></div>{% endfor %}
+    </div>
+  </div>
+  <div class="card accent-card"><h2>创建新档案</h2><p>昵称仅保存在这台电脑的 SQLite 数据库中。</p>
+    <form class="stack-form" method="post" action="{{ url_for('main.profile_create') }}"><label>学习者昵称<input name="nickname" maxlength="30" placeholder="例如：小星星" required></label><button class="button primary">创建并选择</button></form>
+  </div>
+</section>
+{% endblock %}
+

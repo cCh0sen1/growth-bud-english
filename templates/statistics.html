@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block title %}学习统计{% endblock %}
+{% block content %}
+<div class="page-heading"><div><p class="eyebrow">数据统计</p><h1>看见真实的学习轨迹</h1><p>所有指标均实时查询本地 SQLite 学习记录。</p></div></div>
+<section class="metric-grid"><div class="metric"><span>总答题次数</span><strong>{{ stats.total }}</strong></div><div class="metric"><span>答对</span><strong>{{ stats.correct }}</strong></div><div class="metric"><span>答错</span><strong>{{ stats.incorrect }}</strong></div><div class="metric highlight"><span>整体正确率</span><strong>{{ stats.accuracy }}%</strong></div></section>
+<section class="stats-grid">
+  <div class="card"><h2>不同类别正确率</h2><div class="bar-list">{% for item in stats.categories %}<div><label><span>{{ item.name }}</span><b>{{ item.accuracy }}%</b></label><div class="bar"><i style="width:{{ item.accuracy }}%"></i></div><small>{{ item.correct }} / {{ item.total }} 题</small></div>{% else %}<p class="muted">完成练习后显示。</p>{% endfor %}</div></div>
+  <div class="card"><h2>难度变化趋势</h2><canvas id="trend-chart" width="720" height="280" aria-label="难度变化趋势图"></canvas><div class="legend"><span><i class="dot mint-dot"></i>难度等级</span><span>○ 错误　● 正确</span></div></div>
+  <div class="card"><h2>不同难度表现</h2><div class="difficulty-list">{% for item in stats.difficulties %}<div><span>{{ item.difficulty }} 级</span><b>{{ item.correct }}/{{ item.total }}</b><small>正确率 {{ (item.correct / item.total * 100)|round(1) }}%</small></div>{% else %}<p class="muted">暂无数据。</p>{% endfor %}</div></div>
+  <div class="card"><h2>策略动作概览</h2><div class="difficulty-list">{% for item in stats.actions %}<div><span>{{ item.action }}</span><b>{{ item.count }} 次</b><small>平均奖励 {{ item.avg_reward }}</small></div>{% else %}<p class="muted">暂无数据。</p>{% endfor %}</div><a class="text-link" href="{{ url_for('statistics.algorithm') }}">查看完整算法状态 →</a></div>
+</section>
+{% endblock %}
+{% block scripts %}<script>window.trendData={{ trend|tojson }};</script><script src="{{ url_for('static', filename='js/charts.js') }}"></script>{% endblock %}
+

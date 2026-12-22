@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}学习中心{% endblock %}
+{% block content %}
+<div class="page-heading"><div><p class="eyebrow">学习中心</p><h1>今天想探索什么？</h1><p>每轮 5 题，答完可以休息一下。</p></div><a class="button primary" href="/learn/review">错题复习 · {{ due }}</a></div>
+{% include 'topics.html' %}
+<section class="level-guide card"><b>分级参考</b><div>{% for level, info in difficulty_info.items() %}<span><strong>{{ level }}级 · {{ info.name }}</strong><small>{{ info.goal }}</small></span>{% endfor %}</div></section>
+<section class="explain-band"><b>小芽如何选择下一题？</b><span>最近 5 次正确率 → 掌握程度 → ε-greedy 动作 → 1—3 级难度 → 优先练习同级新题。</span><a href="{{ url_for('statistics.algorithm') }}">查看算法状态</a></section>
+{% endblock %}
+

@@ -1,0 +1,8 @@
+{% extends 'base.html' %}
+{% block title %}题库管理{% endblock %}
+{% block content %}
+<div class="page-heading"><div><p class="eyebrow">题库管理</p><h1>学习内容维护</h1><p>删除题目不会删除历史学习记录中的题目快照。</p></div><a class="button primary" href="{{ url_for('admin.create') }}">新增题目</a></div>
+<form class="filter-bar" method="get"><label>类别<select name="category"><option value="">全部</option>{% for key, name in categories.items() %}<option value="{{ key }}" {{ 'selected' if selected_category == key }}>{{ name }}</option>{% endfor %}</select></label><button class="button small">筛选</button></form>
+<div class="table-card"><table><thead><tr><th>ID</th><th>类别</th><th>难度</th><th>题干</th><th>正确答案</th><th>状态</th><th>操作</th></tr></thead><tbody>{% for q in questions %}<tr><td>{{ q.id }}</td><td>{{ categories[q.category] }}</td><td>{{ q.difficulty }} 级</td><td>{{ q.prompt }}</td><td>{{ q.correct_answer }}</td><td>{{ '启用' if q.active else '停用' }}</td><td class="row-actions"><a href="{{ url_for('admin.edit', question_id=q.id) }}">编辑</a><form method="post" action="{{ url_for('admin.delete', question_id=q.id) }}" onsubmit="return confirm('确定删除这道题吗？')"><button class="link-danger">删除</button></form></td></tr>{% endfor %}</tbody></table></div>
+{% endblock %}
+

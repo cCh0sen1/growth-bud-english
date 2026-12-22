@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}学习记录{% endblock %}
+{% block content %}
+<div class="page-heading"><div><p class="eyebrow">学习记录</p><h1>每一次尝试都有迹可循</h1></div></div>
+<form class="filter-bar" method="get"><label>学习类别<select name="category"><option value="">全部类别</option>{% for key, name in categories.items() %}<option value="{{ key }}" {{ 'selected' if selected_category == key }}>{{ name }}</option>{% endfor %}</select></label><label>答题日期<input type="date" name="date" value="{{ selected_date }}"></label><button class="button small">筛选</button><a href="{{ url_for('records.index') }}">清除</a></form>
+<div class="table-card"><table><thead><tr><th>时间</th><th>类别</th><th>题目</th><th>难度</th><th>结果</th><th>动作</th><th>奖励</th><th></th></tr></thead><tbody>
+{% for r in records %}<tr><td>{{ r['answered_at'] }}</td><td>{{ categories[r['category']] }}</td><td class="truncate">{{ r['question_prompt'] }}</td><td>{{ r['difficulty'] }} 级</td><td><span class="status {{ 'good' if r['is_correct'] else 'bad' }}">{{ '正确' if r['is_correct'] else '错误' }}</span></td><td>{{ r['action'] }}</td><td>{{ '%+.2f'|format(r['reward']) }}</td><td><a href="{{ url_for('records.detail', record_id=r['id']) }}">详情</a></td></tr>{% else %}<tr><td colspan="8" class="empty-cell">暂无符合条件的学习记录。</td></tr>{% endfor %}
+</tbody></table></div>
+{% endblock %}
+

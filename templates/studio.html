@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}英语乐园 · 成长芽{% endblock %}
+{% block content %}
+<section id="studio" data-learner="{{ learner.anonymous_code }}">
+  <div class="studio-title"><div><b class="kicker">ENGLISH CLUB</b><h1>英语乐园</h1></div>
+    <div class="actions"><a class="button ghost" href="/learn/review?subject=english">分级错题 · {{ english_due }}</a><a class="button primary" href="/learn/english">分级练习 →</a></div>
+  </div>
+  <div class="studio-grid">
+    <aside><h3>我的词卡 <small id="count"></small></h3><div id="themes"></div></aside>
+    <div class="desk">
+      <div id="modes"><button>看图跟读</button><button>听音选图</button><button>看图选词</button></div>
+      <div id="exercise"></div>
+      <p class="speech-status" role="status"></p>
+    </div>
+  </div>
+  <p class="muted">词卡和收藏按档案保存在本浏览器。自由练习不计入成绩，进入分级练习可记录表现并自动调整难度。</p>
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/js/speech.js"></script><script src="/static/js/studio.js"></script>{% endblock %}

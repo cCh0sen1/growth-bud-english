@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}{{ category_name }}练习{% endblock %}
+{% block content %}
+<div class="quiz-top"><a href="{{ url_for('learning.center') }}">← 返回学习中心</a><div class="progress-meta"><span>{{ category_name }}</span><b>{% if review %}复习 · 剩余 {{ remaining }} 题{% else %}{{ decision.difficulty }} 级 · {{ difficulty_info[decision.difficulty].name }}{% endif %}</b></div></div>
+<section class="quiz-card">
+  {% if not review %}<b>第 {{ progress|length + 1 }} / 5 题</b>　<progress value="{{ progress|length + 1 }}" max="5"></progress>{% else %}复习不计入正式成绩{% endif %}
+  {% if question.category=='english' %}<a class="studio-link" href="/learn/english/studio">英语乐园 →</a>{% endif %}
+  <h1>{{ question.prompt }}</h1>
+  {% if question.speech_text %}<div class="speech-panel"><button class="speech-button" type="button" data-speech="{{ question.speech_text }}" aria-label="播放英文发音">🔊 听发音</button><span>可以重复点击，跟着读一读</span><p class="speech-status" role="status"></p></div>{% endif %}
+  <form method="post" action="{{ request.full_path if review else url_for('learning.answer') }}" id="answer-form">
+    {% if review %}<input type="hidden" name="attempt" value="{{ question.attempt }}">{% else %}<input type="hidden" name="token" value="{{ decision.token }}">{% endif %}
+    <div class="option-grid">{% for option in question.options %}<label class="option"><input type="radio" name="answer" value="{{ option }}" required><span class="option-letter">{{ ['A','B','C','D','E'][loop.index0] }}</span><span>{{ option }}</span></label>{% endfor %}</div>
+    <button class="button primary wide" type="submit">提交答案</button>
+  </form>
+</section>
+{% if not review %}<details class="algorithm-note"><summary>本题是怎样选出来的？</summary><p>选择前状态：{{ decision.state_before }}；采取动作：{{ decision.action }}；基础难度 {{ decision.base_difficulty }} → 本题难度 {{ decision.difficulty }}。提交后才会计算奖励并更新 Q 值。</p></details>{% endif %}
+{% if question.speech_text %}<script src="{{ url_for('static', filename='js/speech.js') }}"></script>{% endif %}
+{% endblock %}
+

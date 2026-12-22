@@ -1,0 +1,2832 @@
+{
+  "metadata": {
+    "data_type": "模拟数据",
+    "disclaimer": "仅用于验证程序逻辑和策略行为，不代表真实儿童实验效果。",
+    "seed": 2026,
+    "steps": 200
+  },
+  "results": [
+    {
+      "policy": "q_learning",
+      "steps": 200,
+      "correct_count": 159,
+      "accuracy": 0.795,
+      "cumulative_reward": 84.9,
+      "average_difficulty": 1.23,
+      "final_difficulty": 3,
+      "trace": [
+        {
+          "step": 1,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "increase",
+          "reward": -1.4
+        },
+        {
+          "step": 2,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "decrease",
+          "reward": -0.5
+        },
+        {
+          "step": 3,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "decrease",
+          "reward": -0.7
+        },
+        {
+          "step": 4,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 1.3
+        },
+        {
+          "step": 5,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 1.3
+        },
+        {
+          "step": 6,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 7,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 8,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 9,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "increase",
+          "reward": -0.5
+        },
+        {
+          "step": 10,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 11,
+          "difficulty": 3,
+          "correct": 1,
+          "action": "increase",
+          "reward": 0.6
+        },
+        {
+          "step": 12,
+          "difficulty": 3,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 13,
+          "difficulty": 3,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 14,
+          "difficulty": 3,
+          "correct": 0,
+          "action": "increase",
+          "reward": -1.6
+        },
+        {
+          "step": 15,
+          "difficulty": 3,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 16,
+          "difficulty": 3,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 17,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "decrease",
+          "reward": -0.5
+        },
+        {
+          "step": 18,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 1.5
+        },
+        {
+          "step": 19,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "decrease",
+          "reward": -0.7
+        },
+        {
+          "step": 20,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 1.3
+        },
+        {
+          "step": 21,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 22,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 23,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "increase",
+          "reward": -0.5
+        },
+        {
+          "step": 24,
+          "difficulty": 3,
+          "correct": 0,
+          "action": "increase",
+          "reward": -1.4
+        },
+        {
+          "step": 25,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 0.6
+        },
+        {
+          "step": 26,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 27,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 0.6
+        },
+        {
+          "step": 28,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 29,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 30,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 31,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 32,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 33,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 34,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 1.3
+        },
+        {
+          "step": 35,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 36,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 37,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 38,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 39,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 40,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 41,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 42,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 43,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 44,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 45,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 46,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 47,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "increase",
+          "reward": -0.5
+        },
+        {
+          "step": 48,
+          "difficulty": 3,
+          "correct": 0,
+          "action": "increase",
+          "reward": -0.5
+        },
+        {
+          "step": 49,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "decrease",
+          "reward": -1.4
+        },
+        {
+          "step": 50,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 0.6
+        },
+        {
+          "step": 51,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 52,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 53,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 54,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 55,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 56,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 57,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 58,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 59,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 60,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 61,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 62,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 63,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 64,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 65,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 66,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 67,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 68,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 69,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 70,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 71,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 72,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 73,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 74,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 75,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 76,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 77,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 78,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 79,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 80,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 81,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 82,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 83,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 84,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 85,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 86,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 0.4
+        },
+        {
+          "step": 87,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 88,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 89,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 90,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 91,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 92,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 93,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 94,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 95,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 96,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 97,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 98,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "increase",
+          "reward": 1.5
+        },
+        {
+          "step": 99,
+          "difficulty": 3,
+          "correct": 1,
+          "action": "increase",
+          "reward": 1.5
+        },
+        {
+          "step": 100,
+          "difficulty": 3,
+          "correct": 1,
+          "action": "increase",
+          "reward": 1.3
+        },
+        {
+          "step": 101,
+          "difficulty": 3,
+          "correct": 1,
+          "action": "increase",
+          "reward": 1.3
+        },
+        {
+          "step": 102,
+          "difficulty": 3,
+          "correct": 0,
+          "action": "increase",
+          "reward": -0.7
+        },
+        {
+          "step": 103,
+          "difficulty": 3,
+          "correct": 0,
+          "action": "increase",
+          "reward": -0.7
+        },
+        {
+          "step": 104,
+          "difficulty": 3,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 105,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 0.6
+        },
+        {
+          "step": 106,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 0.6
+        },
+        {
+          "step": 107,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 108,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 109,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 110,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 111,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 112,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 113,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 114,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 115,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 116,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 117,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 118,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 119,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 120,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 121,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 122,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 123,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 124,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 125,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 126,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 127,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 0.4
+        },
+        {
+          "step": 128,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 129,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 130,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 131,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 132,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 133,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 134,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 135,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 136,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 137,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 138,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 139,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 140,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 141,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 142,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 143,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 144,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 145,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 146,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 147,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 148,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 149,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 150,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 151,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 152,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 153,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 154,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 155,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 156,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 157,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 158,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 159,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 160,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 161,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 162,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 163,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 164,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 165,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 166,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 167,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "decrease",
+          "reward": 0.4
+        },
+        {
+          "step": 168,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 169,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 170,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 171,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 172,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 173,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 174,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 175,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 176,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 177,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 178,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 179,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 180,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 181,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 182,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 183,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 184,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 185,
+          "difficulty": 1,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 186,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 187,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 188,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 189,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 190,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 191,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 192,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 193,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 194,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 195,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 196,
+          "difficulty": 1,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 197,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "increase",
+          "reward": 1.5
+        },
+        {
+          "step": 198,
+          "difficulty": 3,
+          "correct": 1,
+          "action": "increase",
+          "reward": 1.5
+        },
+        {
+          "step": 199,
+          "difficulty": 3,
+          "correct": 1,
+          "action": "increase",
+          "reward": 1.3
+        },
+        {
+          "step": 200,
+          "difficulty": 3,
+          "correct": 1,
+          "action": "increase",
+          "reward": 1.3
+        }
+      ]
+    },
+    {
+      "policy": "fixed_difficulty",
+      "steps": 200,
+      "correct_count": 129,
+      "accuracy": 0.645,
+      "cumulative_reward": 50.8,
+      "average_difficulty": 2.0,
+      "final_difficulty": 2,
+      "trace": [
+        {
+          "step": 1,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 2,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 3,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 4,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 5,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 6,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 7,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 8,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 9,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 10,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 11,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 12,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 13,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 14,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 15,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 16,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 17,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 18,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 19,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 20,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 21,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 22,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 23,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 24,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 25,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 26,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 27,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 28,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 29,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 30,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 31,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 32,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 33,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 34,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 35,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 36,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 37,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 38,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 39,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 40,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 41,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 42,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 43,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 44,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 45,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 46,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 47,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 48,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 49,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 50,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 51,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 52,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 53,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 54,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 55,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 56,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 57,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 58,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 59,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 60,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 61,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 62,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 63,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 64,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 65,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 66,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 67,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 68,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 69,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 70,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 71,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 72,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 73,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 74,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 75,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 76,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 77,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 78,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 79,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 80,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 81,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 82,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 83,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 84,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 85,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 86,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 87,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 88,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 89,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 90,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 91,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 92,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 93,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 94,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 95,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 96,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 97,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 98,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 99,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 100,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 101,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 102,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 103,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 104,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 105,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 106,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 107,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 108,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 109,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 110,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 111,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 112,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 113,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 114,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 115,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 116,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 117,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 118,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 119,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 120,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 121,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 122,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 123,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 124,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 125,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 126,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 127,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 128,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 129,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 130,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 131,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 132,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 133,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 134,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 135,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 136,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 137,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 138,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 139,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 140,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 141,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 142,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 143,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 144,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 145,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 146,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 147,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 148,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 149,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 150,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 151,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 152,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 153,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 154,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 155,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 156,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 157,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 158,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 159,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 160,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 161,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 162,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 163,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 164,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 165,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 166,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 167,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 168,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 169,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 170,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 171,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 172,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 173,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 174,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 175,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 176,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 177,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 178,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 179,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 180,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 181,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 182,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 183,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 184,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 185,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 186,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 187,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 188,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -1.4
+        },
+        {
+          "step": 189,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 190,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 191,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 192,
+          "difficulty": 2,
+          "correct": 0,
+          "action": "stay",
+          "reward": -0.7
+        },
+        {
+          "step": 193,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 194,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 195,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 1.3
+        },
+        {
+          "step": 196,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 197,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 198,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 199,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        },
+        {
+          "step": 200,
+          "difficulty": 2,
+          "correct": 1,
+          "action": "stay",
+          "reward": 0.6
+        }
+      ]
+    }
+  ]
+}

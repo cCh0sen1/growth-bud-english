@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="feedback-card">
+<img src="/static/buddy.svg" width="120" alt="小芽">
+{% if question %}<h1>{{ '答对啦！' if correct else '再试一次吧' }}</h1>
+<p>{{ question.prompt }}</p><b>{{ question.correct_answer }}</b><p>{{ question.explanation }}</p>{% endif %}
+{% if remaining %}<a class="button primary" href="{{ request.full_path }}">{{ '下一题' if correct else '再试一次' }}</a>{% else %}<h2>已没有待复习的题目</h2>{% endif %}
+<a class="button ghost" href="{{ '/learn/english/studio' if request.args.get('subject')=='english' else '/learn/' }}">返回学习</a>
+</section>
+{% endblock %}

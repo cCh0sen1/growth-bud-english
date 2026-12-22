@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %}答题反馈{% endblock %}
+{% block content %}
+<section class="feedback-card {{ 'correct' if result.is_correct else 'incorrect' }}">
+  <div class="feedback-symbol">{{ '✓' if result.is_correct else '↻' }}</div>
+  <p class="eyebrow">{{ category_name }} · 即时反馈</p>
+  <h1>{{ '答对啦，真棒！' if result.is_correct else '再想一想，也是在进步！' }}</h1>
+  {% if not result.is_correct %}<p>正确答案是：<strong>{{ result.correct_answer }}</strong></p>{% endif %}
+  <div class="explanation"><b>小芽解析</b><p>{{ result.explanation }}</p></div>
+  <p>已完成 {{ progress|length }} / 5 题　·　本轮答对 {{ progress|sum }} 题</p>
+  <details><summary>查看本题策略</summary><div class="feedback-metrics"><div><span>即时奖励</span><strong>{{ '%+.2f'|format(result.reward) }}</strong></div><div><span>状态变化</span><strong>{{ decision.state_before }} → {{ result.state_after }}</strong></div><div><span>Q 值变化</span><strong>{{ '%.3f'|format(result.q_old) }} → {{ '%.3f'|format(result.q_new) }}</strong></div></div>
+  </details><div class="actions center"><a class="button primary" href="{{ url_for('learning.question', category=decision.category) }}">{{ '再来一轮' if progress|length == 5 else '继续下一题' }}</a><a class="button ghost" href="{{ url_for('records.detail', record_id=result.record_id) }}">查看本次记录</a></div>
+  <p><a href="/learn/">返回学习中心</a>　{% if due %}<a href="/learn/review">错题复习 · {{ due }}</a>{% endif %}</p>
+</section>
+{% endblock %}
+

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}个性化早教交互系统{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/garden.css') }}">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="{{ url_for('main.index') }}"><img width="42" height="42" alt="" src="/static/buddy.svg"><span>成长芽</span></a>
+    <nav aria-label="主导航">
+      <a href="/">首页</a>
+      <a href="/learn/english/studio">英语乐园</a>
+      <a href="/learn/">学习中心</a>
+      <a href="/learn/review">错题复习</a>
+      <a href="{{ url_for('records.index') }}">学习记录</a>
+      <a href="{{ url_for('statistics.index') }}">数据统计</a>
+      <a href="{{ url_for('statistics.algorithm') }}">算法状态</a>
+      <a href="{{ url_for('admin.index') }}">题库管理</a>
+    </nav>
+    <a class="profile-link" href="{{ url_for('main.profiles') }}">学习者档案</a>
+  </header>
+  <script>
+    for (const link of document.querySelectorAll('.topbar a')) {
+      if (link.pathname === location.pathname) link.setAttribute('aria-current','page');
+    }
+  </script>
+  <main class="page-shell">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}<section class="flash-stack" aria-live="polite">
+        {% for category, message in messages %}<div class="flash {{ category }}">{{ message }}</div>{% endfor %}
+      </section>{% endif %}
+    {% endwith %}
+    {% block content %}{% endblock %}
+  </main>
+  <script>setTimeout(() => document.querySelector('.flash-stack')?.remove(), 4000)</script>
+  <footer><a href="/about">系统说明</a>　·　本地学习辅助工具 · 不采集真实身份、图像或声音</footer>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
+
